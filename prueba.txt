@@ -1,0 +1,5 @@
+PRUEBA ENFOCA TU FE 847291
+
+Will, Jarvis y Claude están haciendo ingeniería inversa de una biblioteca documental para Enfoca tu Fe.
+
+Este texto existe únicamente para comprobar si ChatGPT puede recuperar directamente un archivo de texto alojado en GitHub Pages.
